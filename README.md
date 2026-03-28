@@ -1,16 +1,14 @@
-## Hi there 👋
+# Gabriel Kaizer
 
-<!--
-**GabKai/GabKai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering Student at CEFET-MG**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Focus
+* **Languages:** C#, Java, Angular, VueJs, ReactJs, Python, Javascript, Typescript
+* **Game Development:** C# with Godot Engine
+* **Data Science:** Machine Learning applications in Industrial Engineering
+
+### Contact
+* **LinkedIn:** [linkedin.com/in/gabrielkaizer](https://www.linkedin.com/in/gabriel-kaizer-713704248/)
+* **Email:** gabrielkaizer04@gmail.com
